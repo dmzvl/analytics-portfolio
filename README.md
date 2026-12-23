@@ -38,6 +38,16 @@ A working analytics workflow tool that takes raw KPI metrics and returns structu
 
 ---
 
+### [`nyc-311-forecasting`](./nyc-311-forecasting/)
+**How many 311 requests should NYC staff for next quarter? | Prophet time-series forecasting**
+
+Forecasts Q1 2024 daily 311 service request volume from three years of NYC Open Data (2021–2023) and translates the result into a staffing range: 728,856 expected requests, or about 164 agents, with surge capacity of 187. Tests four model specifications on a 90-day holdout and documents what didn't work: tuning did not improve on the baseline, and the 80% interval covered only 66% of actual days. The staffing figures use an illustrative throughput of 50 requests per agent per day.
+
+**Key methods:** Prophet, seasonal decomposition, event handling, temporal holdout, uncertainty intervals  
+**Business question:** How do we turn a volume forecast into a staffing decision while being honest about its uncertainty?
+
+---
+
 ### [`ols-wage-regression`](./ols-wage-regression/)
 **Returns to education and the gender wage gap | OLS regression with diagnostics**
 
